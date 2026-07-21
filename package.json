@@ -1,0 +1,40 @@
+{
+    "name": "exercice-1",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "lint": "oxlint",
+        "lint:fix": "oxlint --fix",
+        "fmt": "oxfmt",
+        "fmt:check": "oxfmt --check",
+        "prepare": "husky",
+        "build": "rolldown -c",
+        "start": "node --import jiti/register src/index.ts",
+        "start:watch": "node --watch --import jiti/register src/index.ts"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "@types/node": "^26.1.1",
+        "globals": "^17.7.0",
+        "husky": "^9.1.7",
+        "jiti": "^2.7.0",
+        "lint-staged": "^16.4.0",
+        "oxfmt": "^0.59.0",
+        "oxlint": "^1.74.0",
+        "rolldown": "^1.2.0",
+        "rollup-plugin-copy": "^3.5.0",
+        "typescript": "^7.0.2"
+    },
+    "lint-staged": {
+        "*": "oxfmt --no-error-on-unmatched-pattern"
+    },
+    "dependencies": {
+        "oxc-minify": "^0.140.0"
+    }
+}

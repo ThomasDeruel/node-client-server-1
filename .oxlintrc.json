@@ -1,0 +1,15 @@
+{
+    "$schema": "./node_modules/oxlint/configuration_schema.json",
+    "plugins": ["typescript", "unicorn", "oxc"],
+    "categories": {
+        "correctness": "error"
+    },
+    "rules": {
+        "no-unassigned-vars": "error",
+        "no-var": "error",
+        "node/callback-return": "error"
+    },
+    "env": {
+        "builtin": true
+    }
+}
