@@ -32,7 +32,10 @@
         "typescript": "^7.0.2"
     },
     "lint-staged": {
-        "*": "oxfmt --no-error-on-unmatched-pattern"
+        "*.{js,jsx,ts,tsx}": [
+            "oxlint --fix",
+            "oxfmt --no-error-on-unmatched-pattern"
+        ]
     },
     "dependencies": {
         "oxc-minify": "^0.140.0"
