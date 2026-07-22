@@ -12,12 +12,16 @@ const server = http.createServer(async (req, res) => {
     switch (req.url) {
         case '/':
             path += 'index.html';
+            res.statusCode = 200;
             break;
         case '/about':
             path += 'about.html';
+            res.statusCode = 200;
+
             break;
         default:
             path += '404.html';
+            res.statusCode = 404;
     }
 
     res.setHeader('Content-type', 'text/html; charset=utf-8');
